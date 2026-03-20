@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="title" style="color:#E6BBFC;">
+  Bienvenido, {{ name }}
+</h1>
+
+<p style="color:#C663F8;">
+    Tu nombre completo es: <strong style="color:#2F0344;">{{ name }}</strong>
+</p>
+
+Si eres administrador puedes entrar al área de 
+<a href="/admin" style="color:#2F0344;">Administrador</a>
+{% endblock %}

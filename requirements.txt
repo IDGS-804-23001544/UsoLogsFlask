@@ -1,0 +1,8 @@
+Flask
+Flask-SQLAlchemy
+Flask-Security-Too
+Flask-Admin
+Werkzeug
+PyMySQL
+email-validator
+passlib 
